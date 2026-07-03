@@ -97,7 +97,6 @@ class Game {
             }
         }
     }
-
     public static void main(String args[]) {
         Game ob = new Game();
         ob.getWord();
